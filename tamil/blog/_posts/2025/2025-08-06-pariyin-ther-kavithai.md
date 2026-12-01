@@ -6,7 +6,7 @@ permalink: /tamil/blog/:title/
 
 date: 2025-08-07
 title: பாரியின் தேர்
-video-id: bjbmvo7-7jQ
+video-id: XkKrEkLGRys
 ---
 
 காவி நிறத்தவளே   
