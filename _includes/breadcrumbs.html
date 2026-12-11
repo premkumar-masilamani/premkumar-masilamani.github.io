@@ -3,16 +3,16 @@
   {% assign home_text = site.breadcrumbs_texts.home[page.lang] %}
   {% assign lang_text = site.breadcrumbs_texts.lang[page.lang] %}
 
-  <a href="{{ site.home }}">{{ home_text }}</a>
+  <a href="/">{{ home_text }}</a>
   &nbsp;&gt;&nbsp;
 
   {% if page.type %}
-    <a href="{{ site.home }}/{{ page.lang }}/">{{ lang_text }}</a>
+    <a href="/{{ page.lang }}/">{{ lang_text }}</a>
     &nbsp;&gt;&nbsp;
 
     {% assign item_text = site.breadcrumbs_texts.channels[page.lang][page.type] %}
     {% if page.layout == "post" %}
-      <a href="/{{ page.lang }}/{{ page.type }}">{{ item_text }}</a>
+      <a href="/{{ page.lang }}/{{ page.type }}/">{{ item_text }}</a>
     {% else %}
       <span>{{ item_text }}</span>
     {% endif %}

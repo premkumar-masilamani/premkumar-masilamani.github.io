@@ -2,7 +2,7 @@
 layout: page
 ---
 
-<h2>{{ page.posts_heading }}</h2>
+<h1>{{ page.posts_heading }}</h1>
 
 {% assign filtered_posts = site.posts | where: "lang", page.lang | where: "type", page.type %}
 {% assign posts_by_year = filtered_posts | group_by_exp: "post", "post.date | date: '%Y'" %}
