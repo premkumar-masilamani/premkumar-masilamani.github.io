@@ -26,15 +26,12 @@
 		<managingEditor><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></managingEditor>
 		<webMaster><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></webMaster>
 
-		{% assign target_year = page.year | append: "" %}
 		{% assign substack_lang = "en" %}
 		{% if page.lang == "tamil" %}{% assign substack_lang = "ta" %}{% endif %}
 		{% assign filtered_posts = site.posts | where: "lang", page.lang | where: "type", page.type %}
 		{% assign sorted_posts = filtered_posts | sort: "date" | reverse %}
 
 		{% for post in sorted_posts %}
-			{% assign post_year = post.date | date: "%Y" %}
-			{% if post_year == target_year %}
 			<item>
 				<title><![CDATA[{{ post.title }}]]></title>
 				<link><![CDATA[{{ site.home }}{{ post.url }}]]></link>
@@ -48,7 +45,6 @@
 				<pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
 				<guid isPermaLink="true">{{ site.home }}{{ post.url }}</guid>
 			</item>
-			{% endif %}
 		{% endfor %}
 	</channel>
 </rss>
