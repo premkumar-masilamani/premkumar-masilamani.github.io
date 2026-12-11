@@ -12,7 +12,7 @@ title: Dimensions and Time Travel
 
 Let's go back to the basics.
 
-<p class="img-wrapper-75"><img src="{{site[page.lang][page.type].downloads}}/spatial-dimensions.jpeg" alt="3 Spatial Dimensions" decoding="async"/></p>
+<p class="img-wrapper-75"><img src="/downloads/{{ page.lang }}/{{ page.type }}/spatial-dimensions.jpeg" alt="3 Spatial Dimensions" decoding="async"/></p>
 
 **One dimension - A Line.** Imagine an ant in a thread. That ant can move only forward or backward. One directional movement only.
 
@@ -34,7 +34,7 @@ Oh wait, there is **time**.
 
 Let's add time as the fourth dimension. But, how would you explain it? Instead of the movements to explain the dimensions, let's use the example of meeting someone in a specific place and time. That means we need to have three dimensions to locate the person in space and one extra dimension "time" to meet the person at the agreed time. All is well.
 
-<p class="img-wrapper-75"><img src="{{site[page.lang][page.type].downloads}}/4-dimensions.jpeg" alt="3 Spatial Dimensions and Time as 4th Dimension" decoding="async"/></p>
+<p class="img-wrapper-75"><img src="/downloads/{{ page.lang }}/{{ page.type }}/4-dimensions.jpeg" alt="3 Spatial Dimensions and Time as 4th Dimension" decoding="async"/></p>
 
 When visualized this way, I actually get confused. It contradicts two properties of spatial dimensions (there are more, I am using these 2 for simple explanations).
 
@@ -48,7 +48,7 @@ Time as a fourth dimension, contradicts both of these properties.
 
 Thus, I would like to perceive time as not a fourth dimension, but a concept to measure the duration between two events, across all the dimensions. Let's change the visualization to this.
 
-<p class="img-wrapper-75"><img src="{{site[page.lang][page.type].downloads}}/3-dimensions-and-time.jpeg" alt="3 Spatial Dimensions and Time as Common Denominator" decoding="async"/></p>
+<p class="img-wrapper-75"><img src="/downloads/{{ page.lang }}/{{ page.type }}/3-dimensions-and-time.jpeg" alt="3 Spatial Dimensions and Time as Common Denominator" decoding="async"/></p>
 
 So far with me?
 
@@ -58,7 +58,7 @@ So far with me?
 
 In simple terms, time travel is going back in time.
 
-<p class="img-wrapper-75"><img src="{{site[page.lang][page.type].downloads}}/time-as-slices.jpeg" alt="Time as Slices" width="50%" decoding="async"/></p>
+<p class="img-wrapper-75"><img src="/downloads/{{ page.lang }}/{{ page.type }}/time-as-slices.jpeg" alt="Time as Slices" width="50%" decoding="async"/></p>
 
 1. To explain time travel, let's establish some constructs,
 2. The Big Bang was the beginning of the universe.

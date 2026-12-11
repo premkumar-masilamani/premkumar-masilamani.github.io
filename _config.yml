@@ -30,8 +30,6 @@ english:
     description: A Wandering Soul
     author: Premkumar Masilamani
     email: premkumar.masilamani.2020@gmail.com
-    url: /english/blog
-    downloads: /downloads/english/blog
     subscription_intro: "Thank you for reading. If this article sparked a thought, raised a question, or inspired a different perspective, I'd love to hear from you."
     substack: https://wanderingsoul007.substack.com/subscribe
   podcast:
@@ -39,8 +37,6 @@ english:
     description: The Beautiful Contradiction
     author: Premkumar Masilamani
     email: premkumar.masilamani.2020@gmail.com
-    url: /english/podcast
-    downloads: /downloads/english/podcast
     subscription_intro: "Thank you for listening. If this episode sparked a thought, raised a question, or inspired a different perspective, I hope you'll join me for future episodes."
     gcs_bucket: https://storage.googleapis.com/premkumar-masilamani-podcast-to-be-created
 tamil:
@@ -49,8 +45,6 @@ tamil:
     description: சலனமில்லா பெருங்கூச்சல்
     author: பிரேம்குமார் மாசிலாமணி
     email: premkumar.masilamani.2020@gmail.com
-    url: /tamil/blog
-    downloads: /downloads/tamil/blog
     subscription_intro: "இந்த வலைப்பதிவை படித்ததற்கு நன்றி. இது உங்களை மகிழ்வித்து இருக்கும் அல்லது சிந்திக்க தூண்டியிருக்குமென நம்புகிறேன். உங்கள் எண்ணங்கள் மற்றும் கேள்விகளை பகிர்ந்துகொள்ள விரும்பினால்:"
     substack: https://thequietscream.substack.com/subscribe
   a400:
@@ -58,8 +52,6 @@ tamil:
     description: அகநானூறு
     author: பிரேம்குமார் மாசிலாமணி
     email: premkumar.masilamani.2020@gmail.com
-    url: /tamil/a400
-    downloads: /downloads/tamil/a400
     subscription_intro: "இந்த அகநானூறு பாடல் உங்களை மகிழ்வித்து இருக்கும் அல்லது சிந்திக்கத் தூண்டியிருக்குமென நம்புகிறேன். இந்த சங்க இலக்கியப் பயணத்தில் உங்கள் எண்ணங்கள் மற்றும் கேள்விகளை பகிர்ந்துகொள்ள விரும்பினால்:"
     substack: https://agananooru.substack.com/subscribe
   podcast:
@@ -67,8 +59,6 @@ tamil:
     description: இந்த நிமிஷம் என்ன தோணுதோ, அதையே பேசறேன் - நிகழே அதுவே
     author: பிரேம்குமார் மாசிலாமணி
     email: premkumar.masilamani.2020@gmail.com
-    url: /tamil/podcast
-    downloads: /downloads/tamil/podcast
     gcs_bucket: https://storage.googleapis.com/premkumar-masilamani-podcast-nigazhe-adhuve
     subscription_intro: "எனது வளையொலியை கேட்டதற்கு நன்றி. இது உங்களை சிந்திக்க தூண்டியிருக்குமென நம்புகிறேன். உங்கள் எண்ணங்கள் மற்றும் கேள்விகளை பகிர்ந்துகொள்ள விரும்பினால்:"
 

@@ -53,7 +53,7 @@ Where all I need is
 
 {% highlight html wrap  %}
 
-<img style="float: left;" src="{{site[page.lang][page.type].downloads}}/image.jpg"/>
+<img style="float: left;" src="/downloads/{{ page.lang }}/{{ page.type }}/image.jpg"/>
 
 {% endhighlight %}
 

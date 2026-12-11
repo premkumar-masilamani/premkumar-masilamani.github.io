@@ -11,6 +11,6 @@
         {% endif %}
     </li>
     <li>
-        <a href="{{ site[page.lang][page.type].url }}/feed.xml" target="_blank" rel="noopener noreferrer">{% if page.lang == "tamil" %}RSS மூலம் தொடர்ந்து படியுங்கள்{% else %}Subscribe via RSS{% endif %}</a>
+        <a href="/{{ page.lang }}/{{ page.type }}/feed.xml" target="_blank" rel="noopener noreferrer">{% if page.lang == "tamil" %}RSS மூலம் தொடர்ந்து படியுங்கள்{% else %}Subscribe via RSS{% endif %}</a>
     </li>
 </ul>

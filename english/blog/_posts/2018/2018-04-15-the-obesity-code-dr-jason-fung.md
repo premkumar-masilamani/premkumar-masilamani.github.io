@@ -14,4 +14,4 @@ title: The Obesity Code
 
 Here is my picture review of the book.
 
-![The Obesity Code]({{site[page.lang][page.type].downloads}}/premkumar-masilamani-the-obesity-code-small.jpg)
+![The Obesity Code](/downloads/{{ page.lang }}/{{ page.type }}/premkumar-masilamani-the-obesity-code-small.jpg)
