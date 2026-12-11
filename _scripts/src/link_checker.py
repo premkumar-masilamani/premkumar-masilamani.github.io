@@ -22,35 +22,60 @@ SPECIAL_DOMAINS = [
 
 
 def extract_urls_from_html(file_path):
-    """Extract all URLs from an HTML file."""
+    """Extract all URLs (external and internal) from an HTML file."""
     urls = set()
-    base_url = f"file://{os.path.dirname(os.path.abspath(file_path))}/"
 
     try:
         with open(file_path, "r", encoding="utf-8") as file:
             soup = BeautifulSoup(file, "html.parser")
 
-            # Process <a href="..."> links
-            for link in soup.find_all("a", href=True):
-                url = link.get("href")
-                if url and not url.startswith(("#", "mailto:", "tel:")):
-                    # Make relative URLs absolute
-                    if not url.startswith(("http://", "https://")):
-                        url = urllib.parse.urljoin(base_url, url)
+            # Process <a href="..."> and <link href="...">
+            for tag in soup.find_all(["a", "link"], href=True):
+                url = tag.get("href")
+                if url and not url.startswith(("#", "mailto:", "tel:", "javascript:")):
                     urls.add(url)
 
-            # Process <img src="..."> and other elements with src attribute
-            for tag in soup.find_all(["img", "script"], src=True):
+            # Process <img src="...">, <script src="...">, <audio src="...">, <source src="...">, and <iframe src="...">
+            for tag in soup.find_all(["img", "script", "audio", "source", "iframe"], src=True):
                 url = tag.get("src")
                 if url and not url.startswith(("#", "data:")):
-                    if not url.startswith(("http://", "https://")):
-                        url = urllib.parse.urljoin(base_url, url)
                     urls.add(url)
 
     except Exception as e:
         print(f"Error parsing {file_path}: {e}")
 
     return urls
+
+
+def is_local_site_url(url):
+    """Check if a URL points to the local site (relative path, localhost, or production domain)."""
+    parsed = urllib.parse.urlparse(url)
+    if not parsed.scheme and not parsed.netloc:
+        return True
+    return parsed.netloc in (
+        "localhost:4000",
+        "127.0.0.1:4000",
+        "www.premkumarmasilamani.com",
+        "premkumarmasilamani.com",
+    )
+
+
+def resolve_internal_path(url, file_path, site_root):
+    """Resolve an internal URL to a file path under site_root and check if it exists."""
+    parsed = urllib.parse.urlparse(url)
+    path = urllib.parse.unquote(parsed.path)
+
+    if path.startswith("/"):
+        rel = path.lstrip("/")
+        candidate = os.path.join(site_root, rel)
+    else:
+        candidate = os.path.normpath(os.path.join(os.path.dirname(file_path), path))
+
+    if os.path.isfile(candidate):
+        return True
+    if os.path.isdir(candidate) and os.path.isfile(os.path.join(candidate, "index.html")):
+        return True
+    return False
 
 
 def is_external_url(url):
@@ -114,11 +139,27 @@ def find_broken_links(directory):
         urls = extract_urls_from_html(file_path)
         all_urls[file_path] = urls
 
+    # Check internal URLs against built _site directory
+    broken_internal = []
+    for file_path, urls in all_urls.items():
+        for url in urls:
+            if is_local_site_url(url):
+                if not resolve_internal_path(url, file_path, directory):
+                    broken_internal.append((file_path, url))
+
+    if broken_internal:
+        print(f"\nFound {len(broken_internal)} broken internal links:")
+        for file_path, url in broken_internal:
+            rel_path = os.path.relpath(file_path, directory)
+            print(f"  {rel_path} → {url}")
+    else:
+        print("\nNo broken internal links found!")
+
     # Count external URLs
     external_urls = set()
     for urls in all_urls.values():
         for url in urls:
-            if is_external_url(url):
+            if not is_local_site_url(url) and is_external_url(url):
                 external_urls.add(url)
 
     print(f"Found {len(external_urls)} unique external URLs to check")

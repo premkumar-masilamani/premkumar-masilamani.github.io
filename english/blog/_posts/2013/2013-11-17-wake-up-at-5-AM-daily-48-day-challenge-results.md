@@ -34,7 +34,7 @@ One such assumption that I made along the way was - "I must switch from the IT i
 
 > "My [blueprint][bp-url] for life is no longer non-negotiable. It will adapt and evolve."
 
-[bp-url]: {{site[page.lang][page.type].url}}/blueprint-for-life-find-yours/
+[bp-url]: /{{ page.lang }}/{{ page.type }}/blueprint-for-life-find-yours/
 
 **Respect Social Pressure** - Whenever I take up any challenge, I follow the below idea by Robin Sharma.
 
@@ -50,7 +50,7 @@ Man being a social creature, must depend on others for life and love. I decided 
 
 * **Migrated my blog to Jekyll** - It took two weeks of effort to learn the concepts, technology & framework and migrate from the blogger platform to GitHub. I now blog from VIM editor and [feeling epic][epic-link] :)
 
-[epic-link]: {{site[page.lang][page.type].url}}/blog-like-a-programmer/
+[epic-link]: /{{ page.lang }}/{{ page.type }}/blog-like-a-programmer/
 
 * **Started learning new programming languages** - Started learning Ruby & Dart and started using GitHub as the repository for my open-source projects.
 

@@ -14,9 +14,9 @@ It's not that I am new to Indian Toilets. I have been using it since my childhoo
 
 ## Anal Rectal Angle while Sitting and Squatting
 
-![Anal Rectal Angle - Sitting Vs Squatting]({{site[page.lang][page.type].downloads}}/anal-rectal-angle-sitting-squatting-comparison.jpg)
+![Anal Rectal Angle - Sitting Vs Squatting](/downloads/{{ page.lang }}/{{ page.type }}/anal-rectal-angle-sitting-squatting-comparison.jpg)
 
-![Indian Vs Western Toilet]({{site[page.lang][page.type].downloads}}/indian-vs-western-toilet.jpg)
+![Indian Vs Western Toilet](/downloads/{{ page.lang }}/{{ page.type }}/indian-vs-western-toilet.jpg)
 
 ## What's Next
 

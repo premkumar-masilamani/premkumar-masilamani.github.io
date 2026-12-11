@@ -1,0 +1,30 @@
+---
+layout: empty
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for post in site.posts %}
+  <url>
+    <loc>{{ site.home }}{{ post.url }}</loc>
+    {%- if post.date %}
+    <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
+    {%- endif %}
+  </url>
+{%- endfor %}
+{%- assign exclude_files = "sitemap.xml,feed.xml,robots.txt,404.html,404.md" | split: "," %}
+{%- for p in site.pages %}
+  {%- assign filename = p.path | split: "/" | last %}
+  {%- unless exclude_files contains filename or p.sitemap == false %}
+    {%- if p.url contains ".html" or p.url contains "/" %}
+      {%- unless p.url contains ".xml" or p.url contains ".txt" or p.url contains ".css" or p.url contains ".webmanifest" %}
+  <url>
+    <loc>{{ site.home }}{{ p.url | replace: "index.html", "" }}</loc>
+    {%- if p.date %}
+    <lastmod>{{ p.date | date_to_xmlschema }}</lastmod>
+    {%- endif %}
+  </url>
+      {%- endunless %}
+    {%- endif %}
+  {%- endunless %}
+{%- endfor %}
+</urlset>

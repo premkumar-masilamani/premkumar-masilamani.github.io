@@ -12,7 +12,7 @@
 
     {% assign item_text = site.breadcrumbs_texts.channels[page.lang][page.type] %}
     {% if page.layout == "post" %}
-      <a href="{{ site[page.lang][page.type].url }}">{{ item_text }}</a>
+      <a href="/{{ page.lang }}/{{ page.type }}">{{ item_text }}</a>
     {% else %}
       <span>{{ item_text }}</span>
     {% endif %}

@@ -1,8 +1,10 @@
 <!doctype html>
-<html itemscope itemtype="https://schema.org/Blog" lang="en-US">
+<html itemscope itemtype="https://schema.org/Blog" lang="{% if page.lang == 'tamil' %}ta-IN{% else %}en-US{% endif %}">
     <head>
         {% include metadata.html %}
-        {% include rss.html lang=page.lang type=page.type %}
+        {% if page.lang and page.type %}
+            {% include rss.html lang=page.lang type=page.type %}
+        {% endif %}
     </head>
     <body>
         {% if page.lang and page.type %}

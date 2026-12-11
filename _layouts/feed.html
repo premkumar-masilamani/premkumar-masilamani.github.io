@@ -1,12 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <rss{% if page.type == "podcast" %} xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:anchor="https://anchor.fm/xmlns" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:psc="http://podlove.org/simple-chapters"{% endif %} xmlns:atom="http://www.w3.org/2005/Atom" xmlns:webfeeds="http://webfeeds.org/rss/1.0" version="2.0">
 	<channel>
 		<title><![CDATA[{{ site[page.lang][page.type].title }}]]></title>
-		<link><![CDATA[{{ site[page.lang][page.type].url }}]]></link>
+		<link><![CDATA[{{ site.home }}/{{ page.lang }}/{{ page.type }}]]></link>
 		<description><![CDATA[{{ site[page.lang][page.type].description }}]]></description>
 		<image>
 			<url>{{ site.home }}/downloads/icons/icon.png</url>
 			<title><![CDATA[{{ site[page.lang][page.type].title }}]]></title>
-			<link><![CDATA[{{ site[page.lang][page.type].url }}]]></link>
+			<link><![CDATA[{{ site.home }}/{{ page.lang }}/{{ page.type }}]]></link>
 			<width>144</width>
 			<height>144</height>
 		</image>
@@ -20,7 +21,7 @@
 		<lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
 		<docs>https://www.rssboard.org/rss-specification</docs>
 		<generator>Jekyll Liquid Template in GitHub</generator>
-		<atom:link href="{{ site[page.lang][page.type].url }}/feed.xml" rel="self" type="application/rss+xml" />
+		<atom:link href="{{ site.home }}/{{ page.lang }}/{{ page.type }}/feed.xml" rel="self" type="application/rss+xml" />
 		<managingEditor><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></managingEditor>
 		<webMaster><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></webMaster>
 		{% if page.type == "podcast" %}
@@ -35,7 +36,7 @@
 			<itunes:email><![CDATA[{{ site[page.lang][page.type].email }}]]></itunes:email>
 		</itunes:owner>
 		<itunes:explicit>false</itunes:explicit>
-		<itunes:image href="{{ site[page.lang][page.type].downloads }}/{{ page.artwork }}" />
+		<itunes:image href="{{ site.home }}/downloads/{{ page.lang }}/{{ page.type }}/{{ page.artwork }}" />
 		<itunes:category text="Society &amp; Culture">
 			<itunes:category text="Personal Journals" />
 		</itunes:category>
@@ -52,15 +53,15 @@
 			<item>
 				<title><![CDATA[{{ post.title }}]]></title>
 				<link><![CDATA[{{ site.home }}{{ post.url }}]]></link>
-				<description><![CDATA[{{ post.content | markdownify }}<hr/><p>{{ page.attribution }} <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p>]]></description>
+				<description><![CDATA[{{ post.content }}<hr/><p>{{ page.attribution }} <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p>]]></description>
 				{% if page.type == "podcast" %}
-				<content:encoded><![CDATA[{{ post.content | markdownify }}<hr/><p>{{ page.attribution }} <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p>]]></content:encoded>
+				<content:encoded><![CDATA[{{ post.content }}<hr/><p>{{ page.attribution }} <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p>]]></content:encoded>
 				<dc:creator><![CDATA[{{ site[page.lang][page.type].author }}]]></dc:creator>
 				<itunes:author><![CDATA[{{ site[page.lang][page.type].author }}]]></itunes:author>
-				<itunes:summary><![CDATA[{{ post.content | markdownify }}<hr/><p>{{ page.attribution }} <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p>]]></itunes:summary>
+				<itunes:summary><![CDATA[{{ post.content }}<hr/><p>{{ page.attribution }} <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p>]]></itunes:summary>
 				<itunes:explicit>false</itunes:explicit>
 				{% if post.cover-image %}
-					<itunes:image href="{{ site[page.lang][page.type].downloads }}/{{ post.cover-image }}" />
+					<itunes:image href="{{ site.home }}/downloads/{{ page.lang }}/{{ page.type }}/{{ post.cover-image }}" />
 				{% endif %}
 				{% if post.duration %}
 					<itunes:duration>{{ post.duration }}</itunes:duration>
@@ -79,7 +80,9 @@
 				{% else %}
 					<author><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></author>
 				{% endif %}
+				{% if post.category %}
 				<category><![CDATA[{{ post.category }}]]></category>
+				{% endif %}
 				{% endif %}
 				<pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
 				<guid isPermaLink="true">{{ site.home }}{{ post.url }}</guid>

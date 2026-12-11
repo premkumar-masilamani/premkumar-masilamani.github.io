@@ -100,8 +100,8 @@ Losing contacts does not mean losing friends. I am merely severing one of the co
 
 No. I love writing. I will continue to blog at the below websites. You can subscribe to these blogs if you find them useful.
 
-1. [{{ site[page.lang][page.type].title }}]({{ site[page.lang][page.type].url }})
-2. [{{ site['tamil'][page.type].title }}]({{ site['tamil'][page.type].url }})
+1. [{{ site[page.lang][page.type].title }}](/{{ page.lang }}/{{ page.type }})
+2. [{{ site['tamil'][page.type].title }}](/tamil/{{ page.type }})
 3. ~~Raw Vegan Recipes~~ - I deleted the website. I am no longer a raw vegan. I would suggest doing the opposite. Follow a Paleo lifestyle.
 
 I will also retain my [LinkedIn]({{site.linkedin}}) account for my professional growth.
