@@ -1,0 +1,12 @@
+---
+layout: empty
+lang: tamil
+type: a400
+year: 2019
+permalink: /tamil/a400/sfeed-2019.xml
+
+date: 2026-02-28
+title: Substack RSS Feed (2019)
+---
+
+{% include sfeed.xml %}

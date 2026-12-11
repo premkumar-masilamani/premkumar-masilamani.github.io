@@ -1,0 +1,12 @@
+---
+layout: empty
+lang: english
+type: blog
+year: 2012
+permalink: /english/blog/sfeed-2012.xml
+
+date: 2025-06-01
+title: Substack RSS Feed (2012)
+---
+
+{% include sfeed.xml %}

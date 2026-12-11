@@ -1,0 +1,12 @@
+---
+layout: empty
+lang: tamil
+type: blog
+year: 2026
+permalink: /tamil/blog/sfeed.xml
+
+date: 2025-06-01
+title: Substack RSS Feed
+---
+
+{% include sfeed.xml %}

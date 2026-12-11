@@ -1,0 +1,12 @@
+---
+layout: empty
+lang: english
+type: blog
+year: 2020
+permalink: /english/blog/sfeed-2020.xml
+
+date: 2025-06-01
+title: Substack RSS Feed (2020)
+---
+
+{% include sfeed.xml %}

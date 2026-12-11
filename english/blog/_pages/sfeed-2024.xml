@@ -1,0 +1,12 @@
+---
+layout: empty
+lang: english
+type: blog
+year: 2024
+permalink: /english/blog/sfeed-2024.xml
+
+date: 2025-06-01
+title: Substack RSS Feed (2024)
+---
+
+{% include sfeed.xml %}
