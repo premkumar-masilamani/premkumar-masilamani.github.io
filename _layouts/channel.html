@@ -1,0 +1,39 @@
+---
+layout: page
+---
+
+<h2>{{ page.posts_heading }}</h2>
+
+{% assign filtered_posts = site.posts | where: "lang", page.lang | where: "type", page.type %}
+{% assign posts_by_year = filtered_posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+
+{% for year in posts_by_year %}
+  <h3>{{ year.name }} ({{ year.items | size }})</h3>
+  <ul>
+    {% for post in year.items %}
+      <li>
+        <p>
+          <span class="post-date">{{ post.date | date: '%d-%b-%Y' }}</span>&nbsp;&nbsp;
+          <a href="{{ post.url }}">{{ post.title }}</a>
+        </p>
+      </li>
+    {% endfor %}
+  </ul>
+{% endfor %}
+
+<h2>{{ page.pages_heading }}</h2>
+
+{% assign exclude_pages = "404.md,feed.xml,sitemap.xml,index.html" | split: "," %}
+
+<ul>
+  {% for p in site.pages %}
+    {% assign filename = p.path | split: "/" | last %}
+    {% unless exclude_pages contains filename %}
+      {% if p.lang == page.lang and p.type == page.type %}
+        <li>
+          <a href="{{ p.url }}">{{ p.title | default: filename }}</a>
+        </li>
+      {% endif %}
+    {% endunless %}
+  {% endfor %}
+</ul>

@@ -1,43 +1,8 @@
 ---
-layout: page
+layout: channel
 lang: english
 type: blog
-
 date: 2024-09-29
+posts_heading: Blog Posts
+pages_heading: Pages
 ---
-
-<h2>Blog Posts</h2>
-
-{% assign filtered_posts = site.posts | where: "lang", "english" | where: "type", "blog" %}
-{% assign posts_by_year = filtered_posts | group_by_exp: "post", "post.date | date: '%Y'" %}
-
-{% for year in posts_by_year %}
-  <h3>{{ year.name }} ({{ year.items | size }})</h3>
-  <ul>
-    {% for post in year.items %}
-      <li>
-        <p>
-          <span class="post-date">{{ post.date | date: '%d-%b-%Y' }}</span>&nbsp;&nbsp;
-          <a href="{{ post.url }}">{{ post.title }}</a>
-        </p>
-      </li>
-    {% endfor %}
-  </ul>
-{% endfor %}
-
-<h2>Pages</h2>
-
-{% assign exclude_pages = "404.md,feed.md,sitemap.xml,index.html" | split: "," %}
-
-<ul>
-  {% for page in site.pages %}
-    {% assign filename = page.path | split: "/" | last %}
-    {% unless exclude_pages contains filename %}
-      {% if page.lang == "english" and page.type == "blog" %}
-        <li>
-          <a href="{{ page.url }}">{{ page.title | default: filename }}</a>
-        </li>
-      {% endif %}
-    {% endunless %}
-  {% endfor %}
-</ul>

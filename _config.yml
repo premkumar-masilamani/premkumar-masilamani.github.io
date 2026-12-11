@@ -1,3 +1,4 @@
+url: https://www.premkumarmasilamani.com
 home: https://www.premkumarmasilamani.com
 copyright: copyleft @ 2009.
 
@@ -58,8 +59,8 @@ tamil:
     description: அகநானூறு
     author: பிரேம்குமார் மாசிலாமணி
     email: premkumar.masilamani.2020@gmail.com
-    url: http://www.premkumarmasilamani.com/tamil/a400
-    downloads: http://www.premkumarmasilamani.com/downloads/tamil/a400
+    url: https://www.premkumarmasilamani.com/tamil/a400
+    downloads: https://www.premkumarmasilamani.com/downloads/tamil/a400
     subscription_intro: "இந்த அகநானூறு பாடல் உங்களை மகிழ்வித்து இருக்கும் அல்லது சிந்திக்கத் தூண்டியிருக்குமென நம்புகிறேன். இந்த சங்க இலக்கியப் பயணத்தில் உங்கள் எண்ணங்கள் மற்றும் கேள்விகளை பகிர்ந்துகொள்ள விரும்பினால்:"
     substack: https://agananooru.substack.com/subscribe
   podcast:
@@ -75,8 +76,12 @@ tamil:
 include:
   - "_pages"
 
+exclude:
+  - Makefile
+  - README.md
+  - LICENSE
+
 plugins:
-  - jekyll-seo-tag
   - jekyll-sitemap
 
 # Enable this setting when publishing from India.

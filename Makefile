@@ -13,7 +13,7 @@ run:
 		-p 4000:4000 \
 		-v $${PWD}:/srv/jekyll \
 		jekyll/jekyll:4.2.0 \
-		jekyll serve --config _local-config.yml --watch --incremental --drafts & \
+		jekyll serve --config _config.yml,_local-config.yml --watch --incremental --drafts & \
 		container_pid=$$!; \
 		trap "echo 'Stopping container...'; docker stop premkumar-masilamani-blog && docker rm premkumar-masilamani-blog; exit 0" INT TERM; \
 		wait $$container_pid

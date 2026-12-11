@@ -1,83 +1,20 @@
+url: http://localhost:4000
 home: http://localhost:4000
-copyright: copyleft @ 2009.
-
-logo: /downloads/icons/icon.png
-
-linkedin: https://www.linkedin.com/in/premkumar-masilamani
-toptal: https://www.toptal.com/developers/resume/premkumar-masilamani#rWadYQ
-github: https://github.com/premkumar-masilamani
-coach: https://topmate.io/premkumar_masilamani
-
-breadcrumbs_texts:
-  home:
-    english: "home"
-    tamil: "முகப்பு"
-  lang:
-    english: "english"
-    tamil: "தமிழ்"
-  channels:
-    english:
-      blog: "blog"
-      podcast: "podcast"
-    tamil:
-      blog: "வலைப்பதிவு"
-      a400: "அகநானூறு"
-      podcast: "வளையொலி"
 
 english:
   blog:
-    title: A Wandering Soul
-    description: A Wandering Soul
-    author: Premkumar Masilamani
-    email: premkumar.masilamani.2020@gmail.com
     url: http://localhost:4000/english/blog
     downloads: http://localhost:4000/downloads/english/blog
-    subscription_intro: "Thank you for reading. If this article sparked a thought, raised a question, or inspired a different perspective, I'd love to hear from you."
-    substack: https://wanderingsoul007.substack.com/subscribe
   podcast:
-    title: The Beautiful Contradiction
-    description: The Beautiful Contradiction
-    author: Premkumar Masilamani
-    email: premkumar.masilamani.2020@gmail.com
     url: http://localhost:4000/english/podcast
     downloads: http://localhost:4000/downloads/english/podcast
-    subscription_intro: "Thank you for listening. If this episode sparked a thought, raised a question, or inspired a different perspective, I hope you'll join me for future episodes."
-    gcs_bucket: https://storage.googleapis.com/premkumar-masilamani-podcast-to-be-created
 tamil:
   blog:
-    title: சலனமில்லா பெருங்கூச்சல்
-    description: சலனமில்லா பெருங்கூச்சல்
-    author: பிரேம்குமார் மாசிலாமணி
-    email: premkumar.masilamani.2020@gmail.com
     url: http://localhost:4000/tamil/blog
     downloads: http://localhost:4000/downloads/tamil/blog
-    subscription_intro: "இந்த வலைப்பதிவை படித்ததற்கு நன்றி. இது உங்களை மகிழ்வித்து இருக்கும் அல்லது சிந்திக்க தூண்டியிருக்குமென நம்புகிறேன். உங்கள் எண்ணங்கள் மற்றும் கேள்விகளை பகிர்ந்துகொள்ள விரும்பினால்:"
-    substack: https://thequietscream.substack.com/subscribe
   a400:
-    title: அகநானூறு
-    description: அகநானூறு
-    author: பிரேம்குமார் மாசிலாமணி
-    email: premkumar.masilamani.2020@gmail.com
     url: http://localhost:4000/tamil/a400
     downloads: http://localhost:4000/downloads/tamil/a400
-    subscription_intro: "இந்த அகநானூறு பாடல் உங்களை மகிழ்வித்து இருக்கும் அல்லது சிந்திக்கத் தூண்டியிருக்குமென நம்புகிறேன். இந்த சங்க இலக்கியப் பயணத்தில் உங்கள் எண்ணங்கள் மற்றும் கேள்விகளை பகிர்ந்துகொள்ள விரும்பினால்:"
-    substack: https://agananooru.substack.com/subscribe
   podcast:
-    title: நிகழே அதுவே
-    description: இந்த நிமிஷம் என்ன தோணுதோ, அதையே பேசறேன் - நிகழே அதுவே
-    author: பிரேம்குமார் மாசிலாமணி
-    email: premkumar.masilamani.2020@gmail.com
     url: http://localhost:4000/tamil/podcast
     downloads: http://localhost:4000/downloads/tamil/podcast
-    gcs_bucket: https://storage.googleapis.com/premkumar-masilamani-podcast-nigazhe-adhuve
-    subscription_intro: "எனது வளையொலியை கேட்டதற்கு நன்றி. இது உங்களை சிந்திக்க தூண்டியிருக்குமென நம்புகிறேன். உங்கள் எண்ணங்கள் மற்றும் கேள்விகளை பகிர்ந்துகொள்ள விரும்பினால்:"
-
-include:
-  - "_pages"
-
-plugins:
-  - jekyll-seo-tag
-  - jekyll-sitemap
-
-# Enable this setting when running the docker from India.
-timezone: Asia/Kolkata

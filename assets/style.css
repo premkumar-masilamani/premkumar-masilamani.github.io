@@ -1,14 +1,12 @@
 html {
-    display: table;
-    margin: auto;
     font-family: Georgia, "Times New Roman", Times, serif;
     font-size: 16px; /* 1rem = 16px */
 }
 
 body {
-    display: table-cell;
     max-width: 768px;
-    padding: 5px;
+    margin: 0 auto;
+    padding: 1rem;
     font-size: 1.125rem; /* 18px for better readability */
     line-height: 1.8;
     color: #683919;
@@ -17,7 +15,7 @@ body {
 
 small {
     font-size: 0.875rem; /* 14px */
-    color: gray;
+    color: #5e574e;
 }
 
 a {
@@ -105,7 +103,7 @@ pre code {
 }
 
 .post-date {
-    color: #7e766a;
+    color: #5e574e;
 }
 
 .breadcrumbs {
