@@ -18,3 +18,6 @@ tamil:
   podcast:
     url: http://localhost:4000/tamil/podcast
     downloads: http://localhost:4000/downloads/tamil/podcast
+
+# Enable this setting when running the docker from India.
+timezone: Asia/Kolkata
