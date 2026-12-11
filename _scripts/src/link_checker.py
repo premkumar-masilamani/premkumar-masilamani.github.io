@@ -35,8 +35,8 @@ def extract_urls_from_html(file_path):
                 if url and not url.startswith(("#", "mailto:", "tel:", "javascript:")):
                     urls.add(url)
 
-            # Process <img src="..."> and <script src="...">
-            for tag in soup.find_all(["img", "script"], src=True):
+            # Process <img src="...">, <script src="...">, <audio src="...">, <source src="...">, and <iframe src="...">
+            for tag in soup.find_all(["img", "script", "audio", "source", "iframe"], src=True):
                 url = tag.get("src")
                 if url and not url.startswith(("#", "data:")):
                     urls.add(url)
