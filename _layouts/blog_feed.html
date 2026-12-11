@@ -1,0 +1,26 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:webfeeds="http://webfeeds.org/rss/1.0" version="2.0">
+	<channel>
+{% include feed_channel_meta.xml %}
+		<copyright><![CDATA[{{ site.copyright }}]]></copyright>
+		<category>Blogs</category>
+
+		{% assign filtered_posts = site.posts | where: "lang", page.lang | where: "type", page.type %}
+		{% assign sorted_posts = filtered_posts | sort: "date" | reverse %}
+
+		{% for post in sorted_posts %}
+			<item>
+				<title><![CDATA[{{ post.title }}]]></title>
+				<link><![CDATA[{{ site.home }}{{ post.url }}]]></link>
+				<description><![CDATA[{{ post.content | markdownify }}<hr/><p>{{ page.attribution }} <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p>]]></description>
+				{% if post.author-name %}
+					<author><![CDATA[{{ post.author-email }} ({{ post.author-name }})]]></author>
+				{% else %}
+					<author><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></author>
+				{% endif %}
+				<category><![CDATA[{{ post.category }}]]></category>
+				<pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+				<guid isPermaLink="true">{{ site.home }}{{ post.url }}</guid>
+			</item>
+		{% endfor %}
+	</channel>
+</rss>

@@ -1,0 +1,23 @@
+		<title><![CDATA[{{ site[page.lang][page.type].title }}]]></title>
+		<link><![CDATA[{{ site[page.lang][page.type].url }}]]></link>
+		<description><![CDATA[{{ site[page.lang][page.type].description }}]]></description>
+		<image>
+			<url>{{ site.home }}/downloads/icons/icon.png</url>
+			<title><![CDATA[{{ site[page.lang][page.type].title }}]]></title>
+			<link><![CDATA[{{ site[page.lang][page.type].url }}]]></link>
+			<width>144</width>
+			<height>144</height>
+		</image>
+		<atom:icon>{{ site.home }}/downloads/icons/icon.png</atom:icon>
+		<atom:logo>{{ site.home }}/downloads/icons/icon.png</atom:logo>
+		<webfeeds:icon>{{ site.home }}/downloads/icons/icon.png</webfeeds:icon>
+		<webfeeds:logo>{{ site.home }}/downloads/icons/icon.png</webfeeds:logo>
+		<webfeeds:accentColor>#3b2219</webfeeds:accentColor>
+		<language>{{ page.language }}</language>
+		<pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
+		<lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+		<docs>https://www.rssboard.org/rss-specification</docs>
+		<generator>Jekyll Liquid Template in GitHub</generator>
+		<atom:link href="{{ site[page.lang][page.type].url }}/feed.xml" rel="self" type="application/rss+xml" />
+		<managingEditor><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></managingEditor>
+		<webMaster><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></webMaster>
