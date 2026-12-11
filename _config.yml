@@ -81,8 +81,5 @@ exclude:
   - README.md
   - LICENSE
 
-plugins:
-  - jekyll-sitemap
-
 # Enable this setting when publishing from India.
 timezone: Asia/Kolkata
