@@ -1,6 +1,7 @@
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:anchor="https://anchor.fm/xmlns" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:psc="http://podlove.org/simple-chapters" xmlns:webfeeds="http://webfeeds.org/rss/1.0">
+<rss{% if page.type == "podcast" %} xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:anchor="https://anchor.fm/xmlns" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:psc="http://podlove.org/simple-chapters"{% endif %} xmlns:atom="http://www.w3.org/2005/Atom" xmlns:webfeeds="http://webfeeds.org/rss/1.0" version="2.0">
 	<channel>
 {% include feed_common_meta_tags.xml %}
+		{% if page.type == "podcast" %}
 		<copyright><![CDATA[{{ site[page.lang][page.type].author }}]]></copyright>
 		<category>Podcasts</category>
 		<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
@@ -17,6 +18,10 @@
 			<itunes:category text="Personal Journals" />
 		</itunes:category>
 		<itunes:type>episodic</itunes:type>
+		{% else %}
+		<copyright><![CDATA[{{ site.copyright }}]]></copyright>
+		<category>Blogs</category>
+		{% endif %}
 
 		{% assign filtered_posts = site.posts | where: "lang", page.lang | where: "type", page.type %}
 		{% assign sorted_posts = filtered_posts | sort: "date" | reverse %}
@@ -26,6 +31,7 @@
 				<title><![CDATA[{{ post.title }}]]></title>
 				<link><![CDATA[{{ site.home }}{{ post.url }}]]></link>
 				<description><![CDATA[{{ post.content | markdownify }}<hr/><p>{{ page.attribution }} <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p>]]></description>
+				{% if page.type == "podcast" %}
 				<content:encoded><![CDATA[{{ post.content | markdownify }}<hr/><p>{{ page.attribution }} <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p>]]></content:encoded>
 				<dc:creator><![CDATA[{{ site[page.lang][page.type].author }}]]></dc:creator>
 				<itunes:author><![CDATA[{{ site[page.lang][page.type].author }}]]></itunes:author>
@@ -44,9 +50,17 @@
 					<itunes:episode>{{ post.episode }}</itunes:episode>
 				{% endif %}
 				<itunes:episodeType>full</itunes:episodeType>
-				<guid isPermaLink="true">{{ site.home }}{{ post.url }}</guid>
-				<pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
 				<enclosure url="{{ site[page.lang][page.type].gcs_bucket }}/{{ post.audio-file }}" length="{{ post.audio-length }}" type="audio/mpeg" />
+				{% else %}
+				{% if post.author-name %}
+					<author><![CDATA[{{ post.author-email }} ({{ post.author-name }})]]></author>
+				{% else %}
+					<author><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></author>
+				{% endif %}
+				<category><![CDATA[{{ post.category }}]]></category>
+				{% endif %}
+				<pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+				<guid isPermaLink="true">{{ site.home }}{{ post.url }}</guid>
 			</item>
 		{% endfor %}
 	</channel>
