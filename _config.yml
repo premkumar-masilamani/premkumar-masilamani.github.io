@@ -69,5 +69,3 @@ exclude:
   - Makefile
   - README.md
   - LICENSE
-
-timezone: Asia/Kolkata
