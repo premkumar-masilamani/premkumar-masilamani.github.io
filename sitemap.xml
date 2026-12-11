@@ -5,7 +5,7 @@ layout: empty
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- for post in site.posts %}
   <url>
-    <loc>{{ post.url | absolute_url }}</loc>
+    <loc>{{ site.home }}{{ post.url }}</loc>
     {%- if post.date %}
     <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
     {%- endif %}
@@ -18,7 +18,7 @@ layout: empty
     {%- if p.url contains ".html" or p.url contains "/" %}
       {%- unless p.url contains ".xml" or p.url contains ".txt" or p.url contains ".css" or p.url contains ".webmanifest" %}
   <url>
-    <loc>{{ p.url | replace: "index.html", "" | absolute_url }}</loc>
+    <loc>{{ site.home }}{{ p.url | replace: "index.html", "" }}</loc>
     {%- if p.date %}
     <lastmod>{{ p.date | date_to_xmlschema }}</lastmod>
     {%- endif %}

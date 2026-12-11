@@ -43,7 +43,7 @@
 {%- if page.lang == "tamil" -%}
   {%- assign seo_locale = "ta_IN" -%}
 {%- endif -%}
-{%- assign seo_url = page.url | replace: "index.html", "" | absolute_url -%}
+{%- assign seo_url = page.url | replace: "index.html", "" | prepend: site.home -%}
 {%- assign seo_type = "website" -%}
 {%- if page.layout == "post" -%}
   {%- assign seo_type = "article" -%}
@@ -51,12 +51,12 @@
 
 {%- if page.cover-image -%}
   {%- if channel -%}
-    {%- assign seo_image = channel.downloads | append: "/" | append: page.cover-image -%}
+    {%- assign seo_image = site.home | append: channel.downloads | append: "/" | append: page.cover-image -%}
   {%- else -%}
-    {%- assign seo_image = site.english.blog.downloads | append: "/" | append: page.cover-image -%}
+    {%- assign seo_image = site.home | append: site.english.blog.downloads | append: "/" | append: page.cover-image -%}
   {%- endif -%}
 {%- else -%}
-  {%- assign seo_image = site.url | append: site.logo -%}
+  {%- assign seo_image = site.home | append: site.logo -%}
 {%- endif -%}
 
 <title>{{ seo_title }}</title>
@@ -101,7 +101,7 @@
     "name": {{ seo_site_name | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ site.url | append: site.logo | jsonify }}
+      "url": {{ site.home | append: site.logo | jsonify }}
     }
   }
 }
