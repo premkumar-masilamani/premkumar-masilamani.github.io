@@ -15,7 +15,7 @@
 		<webfeeds:icon>{{ site.home }}/downloads/icons/icon.png</webfeeds:icon>
 		<webfeeds:logo>{{ site.home }}/downloads/icons/icon.png</webfeeds:logo>
 		<webfeeds:accentColor>#3b2219</webfeeds:accentColor>
-		<language>{{ page.language }}</language>
+		<language>{% if page.lang == "tamil" %}ta{% else %}en{% endif %}</language>
 		<pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
 		<lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
 		<docs>https://www.rssboard.org/rss-specification</docs>
