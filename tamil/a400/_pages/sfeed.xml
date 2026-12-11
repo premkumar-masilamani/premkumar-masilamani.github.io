@@ -1,0 +1,58 @@
+---
+layout: empty
+lang: tamil
+type: a400
+permalink: /tamil/a400/sfeed.xml
+
+date: 2026-02-28
+title: Substack RSS Feed
+---
+
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:webfeeds="http://webfeeds.org/rss/1.0" version="2.0">
+	<channel>
+		<title><![CDATA[{{ site[page.lang][page.type].title }}]]></title>
+		<link><![CDATA[{{ site[page.lang][page.type].url }}]]></link>
+		<description><![CDATA[{{ site[page.lang][page.type].description }}]]></description>
+		<image>
+			<url>{{ site.home }}/downloads/icons/icon.png</url>
+			<title><![CDATA[{{ site[page.lang][page.type].title }}]]></title>
+			<link><![CDATA[{{ site[page.lang][page.type].url }}]]></link>
+			<width>144</width>
+			<height>144</height>
+		</image>
+		<atom:icon>{{ site.home }}/downloads/icons/icon.png</atom:icon>
+		<atom:logo>{{ site.home }}/downloads/icons/icon.png</atom:logo>
+		<webfeeds:icon>{{ site.home }}/downloads/icons/icon.png</webfeeds:icon>
+		<webfeeds:logo>{{ site.home }}/downloads/icons/icon.png</webfeeds:logo>
+		<webfeeds:accentColor>#3b2219</webfeeds:accentColor>
+		<copyright><![CDATA[{{ site.copyright }}]]></copyright>
+		<category>Blogs</category>
+		<language>ta</language>
+		<pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
+		<lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+		<atom:link href="{{ site[page.lang][page.type].url }}/sfeed.xml" rel="self" type="application/rss+xml" />
+		<docs>https://www.rssboard.org/rss-specification</docs>
+		<generator>Jekyll Liquid Template in Github</generator>
+		<managingEditor><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></managingEditor>
+		<webMaster><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></webMaster>
+
+		{% assign filtered_posts = site.posts | where: "lang", page.lang | where: "type", page.type %}
+		{% assign sorted_posts = filtered_posts | sort: "date" | reverse %}
+
+		{% for post in sorted_posts %}
+			<item>
+				<title><![CDATA[{{ post.title }}]]></title>
+				<link><![CDATA[{{ site.home }}{{ post.url }}]]></link>
+				<description><![CDATA[{{ post.content | markdownify }}<hr/><p>இந்த உரை முதலில் எனது இணையதளத்தில் வெளியிடப்பட்டது: <a href="{{ site.home }}{{ post.url }}">{{ site.home }}{{ post.url }}</a></p><div><hr/></div><div class="subscription-widget-wrap-editor" data-attrs="{&quot;url&quot;:&quot;{{ site[page.lang][page.type].substack }}?&quot;,&quot;text&quot;:&quot;இணையுங்கள்&quot;,&quot;language&quot;:&quot;ta&quot;}" data-component-name="SubscribeWidgetToDOM"><div class="subscription-widget show-subscribe"><div class="preamble"><p class="cta-caption">{{ site[page.lang][page.type].title }} படித்ததற்கு நன்றி! புதிய பதிவுகளைப் பெற உங்கள் மின்னஞ்சலுடன் இணையுங்கள்.</p></div><form class="subscription-widget-subscribe"><input type="email" class="email-input" name="email" placeholder="உங்கள் மின்னஞ்சலை உள்ளிடவும்…" tabindex="-1"/><input type="submit" class="button primary" value="இணையுங்கள்"/><div class="fake-input-wrapper"><div class="fake-input"></div><div class="fake-button"></div></div></form></div></div>]]></description>
+				{% if post.author-name %}
+					<author><![CDATA[{{ post.author-email }} ({{ post.author-name }})]]></author>
+				{% else %}
+					<author><![CDATA[{{ site[page.lang][page.type].email }} ({{ site[page.lang][page.type].author }})]]></author>
+				{% endif %}
+				<category><![CDATA[{{ post.category }}]]></category>
+				<pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+				<guid isPermaLink="true">{{ site.home }}{{ post.url }}</guid>
+			</item>
+		{% endfor %}
+	</channel>
+</rss>
