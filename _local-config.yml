@@ -27,6 +27,7 @@ breadcrumbs_texts:
 english:
   blog:
     title: A Wandering Soul
+    description: A Wandering Soul
     author: Premkumar Masilamani
     email: premkumar.masilamani.2020@gmail.com
     substack: https://wanderingsoul007.substack.com/subscribe
@@ -34,6 +35,7 @@ english:
     downloads: http://localhost:4000/downloads/english/blog
   podcast:
     title: The Beautiful Contradiction
+    description: The Beautiful Contradiction
     author: Premkumar Masilamani
     email: premkumar.masilamani.2020@gmail.com
     url: http://localhost:4000/english/podcast
@@ -41,6 +43,7 @@ english:
 tamil:
   blog:
     title: சலனமில்லா பெருங்கூச்சல்
+    description: சலனமில்லா பெருங்கூச்சல்
     author: பிரேம்குமார் மாசிலாமணி
     email: premkumar.masilamani.2020@gmail.com
     substack: https://thequietscream.substack.com/subscribe
@@ -48,6 +51,7 @@ tamil:
     downloads: http://localhost:4000/downloads/tamil/blog
   a400:
     title: அகநானூறு
+    description: அகநானூறு
     author: பிரேம்குமார் மாசிலாமணி
     email: premkumar.masilamani.2020@gmail.com
     substack: https://agananooru.substack.com/subscribe
