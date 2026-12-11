@@ -15,16 +15,14 @@ layout: empty
 {%- for p in site.pages %}
   {%- assign filename = p.path | split: "/" | last %}
   {%- unless exclude_files contains filename or p.sitemap == false %}
-    {%- if p.url contains ".html" or p.url contains "/" %}
-      {%- unless p.url contains ".xml" or p.url contains ".txt" or p.url contains ".css" or p.url contains ".webmanifest" %}
+    {%- unless p.url contains ".xml" or p.url contains ".txt" or p.url contains ".css" or p.url contains ".webmanifest" %}
   <url>
     <loc>{{ site.home }}{{ p.url | replace: "index.html", "" }}</loc>
     {%- if p.date %}
     <lastmod>{{ p.date | date_to_xmlschema }}</lastmod>
     {%- endif %}
   </url>
-      {%- endunless %}
-    {%- endif %}
+    {%- endunless %}
   {%- endunless %}
 {%- endfor %}
 </urlset>
