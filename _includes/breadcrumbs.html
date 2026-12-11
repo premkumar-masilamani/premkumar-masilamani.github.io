@@ -10,11 +10,10 @@
     <a href="{{ site.home }}/{{ page.lang }}/">{{ lang_text }}</a>
     &nbsp;&gt;&nbsp;
 
+    {% assign item_text = site.breadcrumbs_texts.channels[page.lang][page.type] %}
     {% if page.layout == "post" %}
-      {% assign item_text = site.breadcrumbs_texts.channels[page.lang][page.type] %}
       <a href="{{ site[page.lang][page.type].url }}">{{ item_text }}</a>
     {% else %}
-      {% assign item_text = site.breadcrumbs_texts.channels[page.lang][page.type] %}
       <span>{{ item_text }}</span>
     {% endif %}
   {% else %}
