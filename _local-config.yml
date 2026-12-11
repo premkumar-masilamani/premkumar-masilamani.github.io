@@ -27,32 +27,37 @@ breadcrumbs_texts:
 english:
   blog:
     title: A Wandering Soul
+    description: A Wandering Soul
     author: Premkumar Masilamani
     email: premkumar.masilamani.2020@gmail.com
-    substack: https://wanderingsoul007.substack.com/subscribe
     url: http://localhost:4000/english/blog
     downloads: http://localhost:4000/downloads/english/blog
+    substack: https://wanderingsoul007.substack.com/subscribe
   podcast:
     title: The Beautiful Contradiction
+    description: The Beautiful Contradiction
     author: Premkumar Masilamani
     email: premkumar.masilamani.2020@gmail.com
     url: http://localhost:4000/english/podcast
     downloads: http://localhost:4000/downloads/english/podcast
+    gcs_bucket: https://storage.googleapis.com/premkumar-masilamani-podcast-to-be-created
 tamil:
   blog:
     title: சலனமில்லா பெருங்கூச்சல்
+    description: சலனமில்லா பெருங்கூச்சல்
     author: பிரேம்குமார் மாசிலாமணி
     email: premkumar.masilamani.2020@gmail.com
-    substack: https://thequietscream.substack.com/subscribe
     url: http://localhost:4000/tamil/blog
     downloads: http://localhost:4000/downloads/tamil/blog
+    substack: https://thequietscream.substack.com/subscribe
   a400:
     title: அகநானூறு
+    description: அகநானூறு
     author: பிரேம்குமார் மாசிலாமணி
     email: premkumar.masilamani.2020@gmail.com
-    substack: https://agananooru.substack.com/subscribe
     url: http://localhost:4000/tamil/a400
     downloads: http://localhost:4000/downloads/tamil/a400
+    substack: https://agananooru.substack.com/subscribe
   podcast:
     title: நிகழே அதுவே
     description: இந்த நிமிஷம் என்ன தோணுதோ, அதையே பேசறேன் - நிகழே அதுவே
