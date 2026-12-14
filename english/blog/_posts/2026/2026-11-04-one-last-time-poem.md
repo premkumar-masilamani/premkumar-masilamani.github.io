@@ -16,50 +16,45 @@ I wanna feel her breath.
 I wanna feel her heart.  
 I wanna feel her body.  
 
-Feel myself. Again.  
-That won’t happen. I know.  
+I wanna feel myself, again.  
 My life is right here, without me.  
-What a pathetic life!  
 
-Why can’t I feel myself?  
-Why do I need her?  
-Why does her smile make me happy?  
-Why do her tears tear me apart?  
+I wanna hug her.  
+One last time.  
 
-I don’t know.  
-
-Why still?  
-That’s the mystery.  
+Her smile made me happy.  
+Her tears tore me apart.  
+Her touch kept me alive.  
+Her words killed me, clean.  
 
 I knew.  
-I knew.  
-I knew.   
 Only I knew.  
+Did she know?  
+I’d never know.  
 
-What a tragedy!  
+I wanna hug her.  
+One last time.  
 
-Expressed my love to the void.  
-I’m lovably challenged.  
+I can't bear the loss of love.  
+It breaks me down every time.  
 A loveless life is much kinder.  
+I wish I knew better.  
 
 Fuck it.  
 
 I wanna fuck her all day, all night.  
-Fuse the bodies with love. Inseparable.  
-A new element in the periodic table.  
+Fuse our bodies with love.  
+Inseparable.  
 
 Fuck my language.  
 Fuck my feelings.  
 Fuck my yearnings.  
 
-Why doesn’t she give a damn about me?  
-
 Love is all I offered.  
+
 Maybe...  
 That’s why she left.  
-Yeah...  
-That’s why she left.  
 
-Still,  
-I wanna hug her...  
+Still...  
+I wanna hug her.  
 One last time!
