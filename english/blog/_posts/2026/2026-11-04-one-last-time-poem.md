@@ -6,6 +6,7 @@ permalink: /english/blog/:title/
 
 date: 2026-11-04
 title: One Last Time
+video-id: FKwKvTZecd4
 ---
 
 I wanna hug her.  
